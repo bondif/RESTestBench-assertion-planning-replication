@@ -1,0 +1,16 @@
+{"case_id": "fastapi-req_2-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:55:19.215536+00:00"}
+{"case_id": "fastapi-req_3-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:55:28.356778+00:00"}
+{"case_id": "fastapi-req_4-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:55:38.045565+00:00"}
+{"case_id": "fastapi-req_5-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:55:47.908280+00:00"}
+{"case_id": "fastapi-req_6-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:55:58.035696+00:00"}
+{"case_id": "fastapi-req_7-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:56:07.000541+00:00"}
+{"case_id": "fastapi-req_8-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:56:13.954365+00:00"}
+{"case_id": "fastapi-req_9-openai_gpt-oss-120b", "stage": "direct", "error": "ValueError: Invalid header value b'Bearer [REDACTED]\\r'", "at_utc": "2026-10-05T19:56:21.221589+00:00"}
+{"case_id": "fastapi-req_2-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:57:43.826345+00:00"}
+{"case_id": "fastapi-req_3-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:57:50.229580+00:00"}
+{"case_id": "fastapi-req_4-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:57:57.242882+00:00"}
+{"case_id": "fastapi-req_5-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:58:05.772864+00:00"}
+{"case_id": "fastapi-req_6-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:58:13.127160+00:00"}
+{"case_id": "fastapi-req_7-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:58:20.303359+00:00"}
+{"case_id": "fastapi-req_8-openai_gpt-oss-120b", "stage": "direct", "status": 403, "body": "error code: 1010\n", "at_utc": "2026-10-05T19:58:27.661430+00:00"}
+{"case_id": "nestjs-realworld-req_2-openai_gpt-oss-120b", "stage": "direct", "error_type": "URLError", "at_utc": "2026-10-05T21:19:31.124235+00:00"}

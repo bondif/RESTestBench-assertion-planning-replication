@@ -1,0 +1,2 @@
+{"case_id": "nestjs-realworld-req_26-openai_gpt-oss-120b", "stage": "plan", "error_type": "TimeoutError", "at_utc": "2026-10-05T23:31:20.977822+00:00"}
+{"case_id": "todoapp-req_6-openai_gpt-oss-120b", "stage": "planned_code", "error_type": "URLError", "at_utc": "2026-10-05T23:31:54.074061+00:00"}

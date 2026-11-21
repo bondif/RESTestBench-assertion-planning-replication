@@ -1,0 +1,13 @@
+{
+  "currency": "USD",
+  "pilot_spend_usd": 1.0031587,
+  "confirmatory_trace_summed_response_usage_usd": 10.83447035,
+  "confirmatory_budget_ledger_usd": 10.81109325,
+  "difference_usd": 0.0233771,
+  "reported_conservative_aggregate_usd": 11.83762905,
+  "authorized_user_cap_usd": 20.0,
+  "hard_stop_usd": 19.5,
+  "successful_api_responses": 2070,
+  "failed_api_attempts": 51,
+  "notes": "The trace-summed response-usage estimate is larger than the budget ledger value and is used for conservative reporting. Failed attempts and repeated successful calls remain represented in the trace archive."
+}

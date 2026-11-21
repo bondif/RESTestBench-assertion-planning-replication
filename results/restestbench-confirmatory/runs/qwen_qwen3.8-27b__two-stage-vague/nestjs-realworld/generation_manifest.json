@@ -1,0 +1,258 @@
+{
+  "tool_name": "GroqRESTestTool",
+  "interactive": false,
+  "tests": [
+    {
+      "requirement_id": 2,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_2/test.py",
+      "generation_cost": 0.0187424,
+      "generation_time_seconds": 8.519979000091553
+    },
+    {
+      "requirement_id": 3,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_3/test.py",
+      "generation_cost": 0.018364000000000002,
+      "generation_time_seconds": 8.152241945266724
+    },
+    {
+      "requirement_id": 4,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_4/test.py",
+      "generation_cost": 0.0188088,
+      "generation_time_seconds": 7.765275716781616
+    },
+    {
+      "requirement_id": 5,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_5/test.py",
+      "generation_cost": 0.018384,
+      "generation_time_seconds": 7.804015636444092
+    },
+    {
+      "requirement_id": 6,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_6/test.py",
+      "generation_cost": 0.0193824,
+      "generation_time_seconds": 8.92290186882019
+    },
+    {
+      "requirement_id": 7,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_7/test.py",
+      "generation_cost": 0.021613600000000004,
+      "generation_time_seconds": 8.66720175743103
+    },
+    {
+      "requirement_id": 8,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_8/test.py",
+      "generation_cost": 0.0204304,
+      "generation_time_seconds": 7.680781126022339
+    },
+    {
+      "requirement_id": 9,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_9/test.py",
+      "generation_cost": 0.0174064,
+      "generation_time_seconds": 6.365598917007446
+    },
+    {
+      "requirement_id": 10,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_10/test.py",
+      "generation_cost": 0.0176816,
+      "generation_time_seconds": 8.188956260681152
+    },
+    {
+      "requirement_id": 11,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_11/test.py",
+      "generation_cost": 0.0194888,
+      "generation_time_seconds": 8.797740936279297
+    },
+    {
+      "requirement_id": 12,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_12/test.py",
+      "generation_cost": 0.0195672,
+      "generation_time_seconds": 8.15439510345459
+    },
+    {
+      "requirement_id": 13,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_13/test.py",
+      "generation_cost": 0.022476,
+      "generation_time_seconds": 9.243298292160034
+    },
+    {
+      "requirement_id": 14,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_14/test.py",
+      "generation_cost": 0.0217664,
+      "generation_time_seconds": 8.033254384994507
+    },
+    {
+      "requirement_id": 15,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_15/test.py",
+      "generation_cost": 0.022097600000000002,
+      "generation_time_seconds": 8.533042907714844
+    },
+    {
+      "requirement_id": 16,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_16/test.py",
+      "generation_cost": 0.0184032,
+      "generation_time_seconds": 6.856749057769775
+    },
+    {
+      "requirement_id": 17,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_17/test.py",
+      "generation_cost": 0.0181968,
+      "generation_time_seconds": 7.5363099575042725
+    },
+    {
+      "requirement_id": 18,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_18/test.py",
+      "generation_cost": 0.0224192,
+      "generation_time_seconds": 10.192754983901978
+    },
+    {
+      "requirement_id": 19,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_19/test.py",
+      "generation_cost": 0.0187048,
+      "generation_time_seconds": 7.3142476081848145
+    },
+    {
+      "requirement_id": 20,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_20/test.py",
+      "generation_cost": 0.018823200000000002,
+      "generation_time_seconds": 8.006624460220337
+    },
+    {
+      "requirement_id": 21,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_21/test.py",
+      "generation_cost": 0.0191104,
+      "generation_time_seconds": 7.540911436080933
+    },
+    {
+      "requirement_id": 22,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_22/test.py",
+      "generation_cost": 0.018196,
+      "generation_time_seconds": 7.690346956253052
+    },
+    {
+      "requirement_id": 23,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_23/test.py",
+      "generation_cost": 0.0212112,
+      "generation_time_seconds": 9.389820575714111
+    },
+    {
+      "requirement_id": 24,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_24/test.py",
+      "generation_cost": 0.0173872,
+      "generation_time_seconds": 6.381602048873901
+    },
+    {
+      "requirement_id": 25,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_25/test.py",
+      "generation_cost": 0.0202504,
+      "generation_time_seconds": 9.049521684646606
+    },
+    {
+      "requirement_id": 26,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_26/test.py",
+      "generation_cost": 0.0196184,
+      "generation_time_seconds": 7.578125476837158
+    },
+    {
+      "requirement_id": 27,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_27/test.py",
+      "generation_cost": 0.0175136,
+      "generation_time_seconds": 7.191570997238159
+    },
+    {
+      "requirement_id": 28,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_28/test.py",
+      "generation_cost": 0.017963200000000002,
+      "generation_time_seconds": 8.477473735809326
+    },
+    {
+      "requirement_id": 29,
+      "service_name": "nestjs-realworld",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_29/test.py",
+      "generation_cost": 0.019695200000000003,
+      "generation_time_seconds": 8.635786294937134
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "design": "post-hoc local surrogate; 5-fold service-stratified grouped out-of-fold SHAP",
+  "rows": 1236,
+  "requirement_groups": 103,
+  "seed": 20261028,
+  "features": [
+    "method",
+    "model",
+    "variant",
+    "service",
+    "requirement_chars"
+  ],
+  "model": "RandomForest, 160 trees, max_depth=6, min_samples_leaf=8, max_features=0.8",
+  "shap_background": "tree_path_dependent",
+  "software_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "shap": "0.54.1"
+  },
+  "source_sha256": {
+    "requirement_scores.csv": "e98c819367314cc0aa81b9b32a41df31c8cfbb3285145acb615ad7ea0461685d",
+    "explanation_cases.csv": "47a460cfad7336a3eaf09856d8560adda650a909c1d1c6d5acc1e10c35787917"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_rows": 984,
+      "test_rows": 252,
+      "test_requirement_groups": 21,
+      "test_service_rows": {
+        "fastapi": 144,
+        "nestjs-realworld": 72,
+        "todoapp": 36
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 984,
+      "test_rows": 252,
+      "test_requirement_groups": 21,
+      "test_service_rows": {
+        "fastapi": 156,
+        "nestjs-realworld": 60,
+        "todoapp": 36
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 984,
+      "test_rows": 252,
+      "test_requirement_groups": 21,
+      "test_service_rows": {
+        "fastapi": 156,
+        "nestjs-realworld": 60,
+        "todoapp": 36
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 996,
+      "test_rows": 240,
+      "test_requirement_groups": 20,
+      "test_service_rows": {
+        "fastapi": 144,
+        "nestjs-realworld": 72,
+        "todoapp": 24
+      }
+    },
+    {
+      "fold": 5,
+      "train_rows": 996,
+      "test_rows": 240,
+      "test_requirement_groups": 20,
+      "test_service_rows": {
+        "fastapi": 144,
+        "nestjs-realworld": 72,
+        "todoapp": 24
+      }
+    }
+  ],
+  "outcomes": {
+    "mutation_score": {
+      "cross_validated_metrics": {
+        "mae": 0.3245141457556709,
+        "baseline_mae": 0.4397295862482741,
+        "r2": 0.26611560495144604
+      },
+      "mean_absolute_oof_shap": {
+        "method": 0.043056769072313185,
+        "model": 0.12572497669326416,
+        "variant": 0.05980787923335949,
+        "service": 0.0905953943403025,
+        "requirement_chars": 0.06557017619943123
+      },
+      "mean_signed_method_shap_by_variant": {
+        "precise|direct": 0.0786998023661004,
+        "precise|quote-gated": -0.03195807951938847,
+        "precise|two-stage": -0.046973788664064375,
+        "vague|direct": 0.01067426532267608,
+        "vague|quote-gated": 0.0288887880808454,
+        "vague|two-stage": -0.039477171754412094
+      }
+    },
+    "nonpass": {
+      "cross_validated_metrics": {
+        "brier": 0.15453610757760003,
+        "baseline_brier": 0.18632447860948378,
+        "roc_auc": 0.7589357885332616,
+        "nonpass_prevalence": 0.24433656957928804
+      },
+      "mean_absolute_oof_shap": {
+        "method": 0.06452711571852293,
+        "model": 0.01960250160840607,
+        "variant": 0.039068062484182646,
+        "service": 0.0747659428627062,
+        "requirement_chars": 0.08274433588181156
+      },
+      "mean_signed_method_shap_by_variant": {
+        "precise|direct": 0.08139453942219596,
+        "precise|quote-gated": -0.07327213392439778,
+        "precise|two-stage": -0.0073183137896556645,
+        "vague|direct": 0.08390144943580453,
+        "vague|quote-gated": -0.10714317951447924,
+        "vague|two-stage": 0.022842912958674123
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "openai/gpt-oss-120b|precise": {
+    "n_requirement_clusters": 103,
+    "difference_pp": -21.359223300970875,
+    "ci_low_pp": -31.067961165048544,
+    "ci_high_pp": -11.650485436893204,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  },
+  "qwen/qwen3.8-27b|precise": {
+    "n_requirement_clusters": 103,
+    "difference_pp": 1.941747572815534,
+    "ci_low_pp": 0.0,
+    "ci_high_pp": 4.854368932038835,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  },
+  "model-averaged|precise": {
+    "n_requirement_clusters": 103,
+    "difference_pp": -9.70873786407767,
+    "ci_low_pp": -14.563106796116505,
+    "ci_high_pp": -4.854368932038835,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  },
+  "openai/gpt-oss-120b|vague": {
+    "n_requirement_clusters": 103,
+    "difference_pp": 17.475728155339805,
+    "ci_low_pp": 8.737864077669903,
+    "ci_high_pp": 26.21359223300971,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  },
+  "qwen/qwen3.8-27b|vague": {
+    "n_requirement_clusters": 103,
+    "difference_pp": 0.0,
+    "ci_low_pp": 0.0,
+    "ci_high_pp": 0.0,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  },
+  "model-averaged|vague": {
+    "n_requirement_clusters": 103,
+    "difference_pp": 8.737864077669903,
+    "ci_low_pp": 4.368932038834951,
+    "ci_high_pp": 13.106796116504855,
+    "bootstrap_replicates": 20000,
+    "seed": 20261013
+  }
+}
