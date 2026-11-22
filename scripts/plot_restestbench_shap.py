@@ -41,15 +41,15 @@ def main() -> None:
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 8,
-            "axes.labelsize": 8,
-            "axes.titlesize": 9,
-            "xtick.labelsize": 7,
-            "ytick.labelsize": 8,
+            "font.size": 10,
+            "axes.labelsize": 11,
+            "axes.titlesize": 12,
+            "xtick.labelsize": 10,
+            "ytick.labelsize": 10,
             "pdf.fonttype": 42,
         }
     )
-    fig, axes = plt.subplots(1, 2, figsize=(7.1, 3.35), sharey=True, layout="constrained")
+    fig, axes = plt.subplots(1, 2, figsize=(7.8, 3.7), sharey=True, layout="constrained")
     specifications = [
         ("mutation_score", "A  Mutation score", "SHAP contribution to predicted score"),
         ("nonpass", "B  Pristine non-pass", "SHAP contribution to predicted probability"),
