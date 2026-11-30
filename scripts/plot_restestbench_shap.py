@@ -52,7 +52,7 @@ def main() -> None:
     fig, axes = plt.subplots(1, 2, figsize=(7.8, 3.7), sharey=True, layout="constrained")
     specifications = [
         ("mutation_score", "A  Mutation score", "SHAP contribution to predicted score"),
-        ("nonpass", "B  Pristine non-pass", "SHAP contribution to predicted probability"),
+        ("nonpass", "B  Non-pass (unmodified)", "SHAP contribution to predicted probability"),
     ]
     rng = np.random.default_rng(20261028)
 

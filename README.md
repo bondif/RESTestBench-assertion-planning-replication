@@ -1,6 +1,6 @@
 # RESTestBench assertion-planning replication package
 
-This package accompanies *Quotation-Conditioned Assertion Planning for REST API Testing: An Evaluation on RESTestBench*. It contains the prompts and model responses, generated pytest files, pristine-service and mutant execution records, case-level scores, analysis code, derived tables, figures, and SHA-256 checksums used in the manuscript. No provider calls are needed to reproduce the reported analyses.
+This package accompanies *Quotation-Conditioned Assertion Planning for REST API Testing: An Evaluation on RESTestBench*. It contains the prompts and model responses, generated pytest files, unmodified-service and mutant execution records, case-level scores, analysis code, derived tables, figures, and SHA-256 checksums used in the manuscript. No provider calls are needed to reproduce the reported analyses.
 
 The archived condition identifier `quote-gated` denotes the quotation-conditioned planning method in the manuscript. Its substring check rejected none of the 738 candidates in parseable plans. The reported method contrast therefore concerns quotation-conditioned prompting and plan structure, not rejection by the check.
 
